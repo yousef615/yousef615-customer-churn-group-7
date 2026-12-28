@@ -1,0 +1,21 @@
+Logistic Regression was selected using 5-fold cross-validation F1 (0.634), before test evaluation. On the test set it achieved the highest recall (0.800) but the lowest F1 (0.621) and accuracy (0.742). The models performed similarly. It was retained because it is simple and interpretable, and we assume that missing a churner costs more than a false alarm.
+
+
+
+After Test results:
+Random Forest is slightly better on test F1 (0.637 vs. 0.624) and ROC-AUC (0.850 vs. 0.847). Logistic Regression led on CV F1, our rule from before testing, and has higher recall
+
+
+
+for Confusion Matrices results:
+Model	Churners caught	Missed churners	False alarms
+Logistic Regression	224	56	214
+Random Forest	212	68	174
+Decision Tree	207	73	171
+Gradient Boosting	200	80	155
+
+Logistic Regression missed the fewest churners but raised the most false alarms. Compared with Random Forest, it caught 12 more churners with 40 more false alarms. Compared with Gradient Boosting, it caught 24 more with 59 more false alarms.
+
+
+Final Selected Model is: Logistic Regression
+We selected Logistic Regression using 5-fold cross-validation F1 (0.634), before test evaluation. On the test set it achieved recall of 0.800, ROC-AUC of 0.847 and F1 of 0.624. Although its test F1 was the lowest of the four, the differences were small. We retained it because it identified the most churners and is easy to interpret. This assumes that missing a churner costs more than contacting a customer who would have stayed.
